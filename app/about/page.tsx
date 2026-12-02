@@ -32,7 +32,7 @@ export default function AboutPage() {
               gaming gear, we focus on everyday value without sacrificing quality.
             </p>
             <p className="mt-4">
-              Based in Winston-Salem, North Carolina, we work with reliable suppliers to offer a
+              We work with reliable suppliers to offer a
               professional, family-friendly shopping experience. Every product in our catalog is
               selected with care, and our team is committed to making browsing, ordering, and
               returns feel simple and convenient.
